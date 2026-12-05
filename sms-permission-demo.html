@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMS permission demo — Spendora</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  video { display: block; width: 100%; max-width: 360px; margin: 24px auto; border-radius: 22px; border: 1px solid var(--border); background: #000; }
+  ol li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Spendora</div>
+    <h1>SMS permission demo</h1>
+    <div class="meta">Spendora: Expense Tracker &middot; how READ_SMS / RECEIVE_SMS are used</div>
+  </header>
+
+  <video src="sms-permission-demo.mp4" controls playsinline preload="metadata"></video>
+  <p style="text-align:center"><a href="sms-permission-demo.mp4">Download the video (MP4, 55 s)</a></p>
+
+  <div class="callout">
+    The app's core feature is <strong>SMS-based money management</strong>: bank, card and UPI
+    transaction alerts are turned into categorised expense/income entries. SMS are parsed
+    <strong>on the device only</strong> and are never uploaded or shared. OTPs, personal messages and
+    promotional SMS are ignored. The feature is optional and can be turned off at any time.
+  </div>
+
+  <h2>What the video shows</h2>
+  <ol>
+    <li>Profile &rarr; Currency &rarr; <strong>Indian Rupee</strong> (SMS tracking supports Indian bank alerts, so it is offered for INR).</li>
+    <li>Profile &rarr; <strong>SMS auto-tracking</strong>: the in-app disclosure explains how it works and the privacy rules before any permission is requested.</li>
+    <li>Tap <strong>Turn on auto-tracking</strong> &rarr; the Android permission dialog &rarr; <strong>Allow</strong>.</li>
+    <li>READ_SMS: a one-time import of bank alerts from the last 90 days (3 transactions added).</li>
+    <li>RECEIVE_SMS: a new bank SMS arrives (<code>AD-HDFCBK: Rs.450.00 debited from A/c XX4821 to SWIGGY via UPI</code>) and is logged instantly.</li>
+    <li>The Activity tab shows the new <strong>Swiggy &minus;&#8377;450</strong> expense, categorised as Food &amp; Dining.</li>
+  </ol>
+
+  <footer>
+    Spendora: Expense Tracker &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot;
+    <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+  </footer>
+</div>
+</body>
+</html>
